@@ -1,10 +1,18 @@
-From http://akirayoungblood.com/projects/custom-waves/
+Related:
+- http://music.arts.uci.edu/dobrian/s16/music147/examples/webaudio/html/vibrato.html
+- https://codepen.io/2kool2/pen/xrLeMq
+- https://github.com/pendragon-andyh/WebAudio-PulseOscillator
+- https://github.com/alemangui/web-audio-resources
+- https://jackschaedler.github.io/circles-sines-signals/dft_introduction.html
 
 Periodic waves use Fourier series math:
-http://people.clarkson.edu/~jsvoboda/Syllabi/EE221/Fourier/FourierSeriesTable.pdf
-https://en.wikipedia.org/wiki/Fourier_series
+- http://people.clarkson.edu/~jsvoboda/Syllabi/EE221/Fourier/FourierSeriesTable.pdf
+- https://en.wikipedia.org/wiki/Fourier_series
 
-This is what Web Audio oscillators use - can't use drawn 8-bit waveforms etc.
+Web Audio oscillators use arrays of -1 to 1 values to represent the periodic waves:
+- https://github.com/mohayonao/wave-tables
+- https://www.sitepoint.com/using-fourier-transforms-web-audio-api/
+- http://akirayoungblood.com/projects/custom-waves/
 
 ```js
 var Waveforms = [{
