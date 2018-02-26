@@ -1,3 +1,11 @@
+# BSP (bryc synth player, working title)
+
+BSP is intended to be an in-browser synth/sequencer. The sound should be generated in real-time - no MP3s, no samples. 
+
+Ideally it should be just as capable as farb-rausch V2 synth, which is a multi-timbrial synth used in demoscene. It should be cable of reading MIDI data which contains notes, tempo, and automation (pitch bend, modulation, breath, CCs, etc.) and reproduce a highly expressive song that can be sequenced in a DAW. I also want to create an in-browser tracker/sequencer with uncompromising automation abilities. All of this should be generated in real-time, with no buffer under-runs, or 'precomputing'. It should load very fast and be capable of playing songs instantaneously. 
+
+To accomplish this, I will use the native Web Audio API, using the available oscillators and filters. I will explore what can be done with periodic waves, Noise, LFOs, EGs, OSCs, PWM, and filters, and go from there. Possibly add velocity sensitivity, arpeggios, portamento, FM, ring modulation and any essentials that can be done.
+
 # Structure of the synth and sequencer
 
 Here I will document how the components are routed, as well as explain certain techniques.
