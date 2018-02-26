@@ -1,4 +1,11 @@
-# Pattern analysis 
+# Structure of the synth and sequencer
+
+Here I will document how the components are routed, as well as explain certain techniques.
+
+
+
+
+# Pattern analysis
 
 
 ## old
