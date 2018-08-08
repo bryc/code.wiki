@@ -1,11 +1,11 @@
-# Intro 
+<!-- # Intro 
 
 My pixicon project originally started as a pixellated representation of a 32-bit hash. Each raw bit of the hash controlled whether a pixel would be filled or not. Later it became a bit more advanced, but stayed pixellated. I eventually added triangles. In any case, it's time to go back to the drawing board and find a better way to generate memorable random patterns.
 
 # Digging deep into symmetry 
 
 GitHub's identicons aren't too dissimilar to mine, however mine uses more pixels, and I use an even number of them (thus the centerline is 'thicker'). But the world of embroidery and quilting gives new insights into symmetry. 
-
+-->
 
 # Four-fold radial symmetry
 
