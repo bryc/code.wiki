@@ -107,15 +107,70 @@ Have basically no info on this one. Even the screenshot might be inaccurate. [A 
 
 ### My contributions
 
-Now for something completely different. My identicon design prototype:
+Now for something completely different. Pixel buffers. This is what GitHub's identicons look like (I added the lines of symmetry):
+
+![image](https://user-images.githubusercontent.com/1408749/44133579-6e614ac8-a02e-11e8-87d1-e325be324ddb.png)
+
+They are very simple. With a 3x5 grid, there are 32,768 (2<sup>15</sup>) possible base patterns. Then a color is specified. It's hard to say how many unique colors there are, since human vision can vary. But the color variations bring us at least 1 billion different icons. 
+
+The ideal approach would be to combine the two methods, as each has their own flaws.
+
+**Here is the initial version of pixicon.js, my pixel-based identicon generator:**
+
+![image](https://user-images.githubusercontent.com/1408749/44133984-a1825b34-a030-11e8-99f5-f04b807b2083.png)
+
+In this version, which can be implemented in 6-15 lines, 32 random pixels are generated on an 8x4 grid (either *on* or *off*). That is already a healthy 4 billion possible patterns. We then reverse the pixel array, which flips the image on both x and y axis. Then two random colors are assigned to each half. And there are two possible orientations (90 degree rotation). This results in a large number of possible icons. Mathematically, there are `2**32 * (360*60*40) * (360*60*40) * 2` possible icons, about 6.4 sextillion.
+
+But one flaw is that the patterns aren't sufficiently memorable. GitHub's identicons work well because there are fewer pixels to remember and each one is large. GitHub also uses horizontal-only reflection which seems to trick our brains better at seeing patterns. 
+
+Switching to horizontal-only makes them slightly more memorable:
+
+![image](https://user-images.githubusercontent.com/1408749/44134885-ad034b72-a034-11e8-8742-47a88f43242e.png)
+
+This is also the general design behind [blockies](https://github.com/download13/blockies) (used by Ethereum):
+
+![image](https://user-images.githubusercontent.com/1408749/44135047-4e84ea8c-a035-11e8-95d2-c5494629a313.png)
+
+****
+
+**Moving forward**, I tried to add triangles to the original design:
 
 ![image](https://user-images.githubusercontent.com/1408749/43694665-6f0ff808-9902-11e8-9d6d-90b0602ce351.png)
 
 
-First of all, there's no radial symmetry here (however, it *can* be done; I'll do it later). Instead of generating 3 distinct shapes, there are 32 distinct blocks that can be one of 6 shapes, generated at random. That pixel matrix is then reflected (like a Rorschach inkblot) on the x or x+y axis. This design allows for 6<sup>32</sup> unique base patterns. Which is a REALLY large number, we're talking 7958661109946400884391936 here (7 septillion). And this does not take color into account at all, or the rotation/reflection modes.
+The basic principle is the same, but triangles are added. I also combine symmetry and rotation modes. Adding triangles means 6 possible shapes, not just 2. This allows for 6<sup>32</sup> **base patterns**. Which is a REALLY large number, we're talking 7958661109946400884391936 here (7 septillion). And this does not take color into account at all, or the rotation/reflection modes.
 
-One problem is the that some icons look less like a pattern and more like white noise. But for the most part, they are highly differentiable from each other, and are highly variable. There is potential here.
+But again, a lot of these aren't that memorable, lack distinct patterns and appear more like white noise. But for the most part, they are highly differentiable from each other, and are highly variable. There is potential here.
 
+**Update: New version with radial and diagonal symmetry**:
+
+![image](https://user-images.githubusercontent.com/1408749/44133275-fd8ba970-a02c-11e8-9883-217b5187110d.png)
+
+These should hopefully be a big improvement over the previous versions. It now uses radial symmetry as well as diagonal symmetry. I'm not quite sure how many possible icons there are. Depending on the mode, there can be 32 thousand to 521 octillion (huge) base patterns. But these patterns typically look better due to symmetry. 
+
+One of the key improvements here is that colors are no longer split into halves. Instead, the icon is generated in two passes. One layer of pixels in one color, and another in a second color. This allows for some pleasant color variety. Also, there are 2 different shades of each color (altered darkness/lightness), giving a bit more life to the icon.
+
+A good thing about using triangles is that they can overlap and sometimes make other shapes:
+
+![image](https://user-images.githubusercontent.com/1408749/44136192-d4592106-a039-11e8-9ecb-df2634fe003e.png)
+
+However I'm wondering if it's too "busy", or too many pixels. It's a 11x11 grid, and the triangles can sometimes be hard to see at smaller resolutions. I also am on the fence on whether **pixels work better**:
+
+![image](https://user-images.githubusercontent.com/1408749/44135563-9091eb44-a037-11e8-8593-3d260853a48d.png)
+
+**Ideas to improve design**:
+1. Use 9x9 and 8x8 grids (4x4 blocks), which should look better at low res (32x32).
+2. Stop using 'random' patterns which can sometimes end up bland. Use **forced symmetry modes**, and perhaps probability maps (likelihood that a square will be filled by a certain shape). And perhaps even shape relationships.
+3. Use a better color algorithm to generate distinct and compatible colors. There are some interesting solutions available.
+4. Use a wider variety of shapes, which play well on a 4x4 pixel grid.
+
+A proposed list of 4x4 shapes (vectorized, ideally):
+
+![image](https://user-images.githubusercontent.com/1408749/44143129-74582c36-a050-11e8-89b6-156b64e6dc68.png)
+
+Note: Some of these shapes are too small at 32x32. 
+
+****
 
 
 # Inspiration from *actual* quilt patterns
