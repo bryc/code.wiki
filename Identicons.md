@@ -131,6 +131,9 @@ This is also the general design behind [blockies](https://github.com/download13/
 
 ![image](https://user-images.githubusercontent.com/1408749/44135047-4e84ea8c-a035-11e8-95d2-c5494629a313.png)
 
+And as a bonus, a more recent take of my own (I call them pixibuds):
+
+![image](https://user-images.githubusercontent.com/1408749/44201988-b43d3f80-a118-11e8-8025-80d2c59a7c2e.png)
 ****
 
 **Moving forward**, I tried to add triangles to the original design:
