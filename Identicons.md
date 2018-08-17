@@ -173,6 +173,13 @@ A proposed list of 4x4 shapes (vectorized, ideally):
 
 Note: Some of these shapes are too small at 32x32. 
 
+
+Note: Layering is indeed the key to creating interesting patterns. Here is a quick hack of Don Park's code that shows before/after:
+
+![image](https://user-images.githubusercontent.com/1408749/44243758-d083bf80-a19e-11e8-9cc9-40dcd26ef704.png)
+
+It's not ideal (doesn't work with transparent backgrounds), but it shows yet another example of the added complexity of layering.
+
 ****
 
 
