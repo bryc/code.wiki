@@ -1,8 +1,7 @@
 ## AHX
-1996 Abyss. Nuff said.
+1996 Abyss. Nuff said. 4 channels, entirely synthetic, and uses pattern matrix.
 
-
-
+![image](https://user-images.githubusercontent.com/1408749/54091231-14652e80-4354-11e9-89e6-7596578191f8.png)
 
 
 ## SoundMon
