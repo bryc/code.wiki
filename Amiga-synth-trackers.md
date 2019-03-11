@@ -46,7 +46,7 @@ https://www.exotica.org.uk/wiki/Mugician
 
 
 ## Future Composer
-1990 Supersero/Superions. Sample+synth. Seems to also use pattern matrix.
+1990 Supersero/Superions. Sample+synth. Seems to also use pattern matrix. Based on Hippel's routines.
 
 https://www.exotica.org.uk/wiki/Future_Composer_(amiga)
 
