@@ -1,10 +1,11 @@
 * [AHX](#ahx)
+* [PreTracker](#pretracker)
 * [Musicline Editor](#Musicline-Editor)
+* [Future Composer](#Future-Composer)
+* [Art of Noise](#Art-of-Noise)
 * [OctaMED](#OctaMED)
 * [SoundMon](#SoundMon)
 * [Mugician](#Mugician)
-* [Future Composer](#Future-Composer)
-* [Art of Noise](#Art-of-Noise)
 * [Delta Music](#Delta-Music)
 * [Sidmon](#Sidmon)
 * [Sidmon II](#Sidmon-II)
@@ -23,11 +24,17 @@
 * [Synthesis](#Synthesis)
 * [StoneTracker](#StoneTracker)
 * [Music Assembler](#Music-Assembler)
+* [David Whittaker](#David-Whittaker)
+* Aegis Sonix
+
 
 ## AHX
 1996 Abyss. Nuff said. 4 channels, entirely synthetic, and uses pattern matrix.
 
 ![image](https://user-images.githubusercontent.com/1408749/54091231-14652e80-4354-11e9-89e6-7596578191f8.png)
+
+## PreTracker
+2019 Abyss. Successor to AHX. Seems to be entirely synthetic (samples generated at runtime), although file size is not as small as AHX. Seems very capable. Should be released publically in April.
 
 ## Musicline Editor
 1993 Christian/Conny Cyréus. 8 voices. Sample+synth. Very capable synthetic instruments.
@@ -197,3 +204,6 @@ No synthetic instruments, but has interesting ideas and lots of docs.
 1990. Not sure if it has any synth stuff.
 
 ![image](https://user-images.githubusercontent.com/1408749/54131008-ddd8f380-43e7-11e9-9ef8-43b39dafb808.png)
+
+## David Whittaker
+David Whittaker's format used in games.
