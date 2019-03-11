@@ -1,12 +1,28 @@
 * [AHX](#ahx)
-* [AHX](#ahx)
-* [AHX](#ahx)
-* [AHX](#ahx)
-* [AHX](#ahx)
-* [AHX](#ahx)
-* [AHX](#ahx)
-* [AHX](#ahx)
-
+* [Musicline Editor](#Musicline-Editor)
+* [OctaMED](#OctaMED)
+* [SoundMon](#SoundMon)
+* [Mugician](#Mugician)
+* [Future Composer](#Future-Composer)
+* [Art of Noise](#Art-of-Noise)
+* [Delta Music](#Delta-Music)
+* [Sidmon](#Sidmon)
+* [Sidmon II](#Sidmon-II)
+* [Sonic Arranger](#Sonic-Arranger)
+* [AProSys](#AProSys)
+* [Fred Editor](#Fred-Editor)
+* [JamCracker](#JamCracker)
+* [EarAche](#EarAche)
+* [Face The Music](#Face-The-Music)
+* [GlueMon](#GlueMon)
+* [TMFX](#TMFX)
+* [InStereo!](#InStereo)
+* [Medley](#Medley)
+* [Jeron Tel](#Jeron-Tel)
+* [SUNTronic](#SUNTronic)
+* [Synthesis](#Synthesis)
+* [StoneTracker](#StoneTracker)
+* []()
 
 ## AHX
 1996 Abyss. Nuff said. 4 channels, entirely synthetic, and uses pattern matrix.
@@ -18,14 +34,12 @@
 
 ![image](https://user-images.githubusercontent.com/1408749/54126326-a5341c80-43dd-11e9-8899-bdcae42c0f41.png)
 
-
 ## OctaMED
 1990 Teijo Kinnunen. Mostly a ProTracker clone (Uses pattern order system), but has synthetic instruments.
 
 https://raw.githubusercontent.com/cpressey/MMD0-tools/master/doc/MED-Format.txt
 
 ![image](https://user-images.githubusercontent.com/1408749/54127349-f0e7c580-43df-11e9-830e-995defa3dbf5.png)
-
 
 ## SoundMon
 Brian Postma, 1989. 15 sample+synth ins, pattern matrix.
@@ -46,7 +60,7 @@ Formats:
 ### BSEditor 0.3 (Win, 2000)
 ![image](https://user-images.githubusercontent.com/1408749/54089555-6d2acc00-4340-11e9-8986-181cc184d2f1.png)
 
-## Digital Mugician 
+## Mugician 
 1990 Thalamus Software (Reinier van Vliet). Not sure if synthetic (seems mostly samples), but it's also pattern-matrix. Might be able to "draw" waveforms?
 
 file extensions are .dmu and .mug.
@@ -121,37 +135,23 @@ https://www.exotica.org.uk/wiki/JamCracker
 
 ![image](https://user-images.githubusercontent.com/1408749/54122653-07881f80-43d4-11e9-9d7c-7cb2dc4da4e3.png)
 
-
-
 ## EarAche
 1990 Morten Groulef. Obscure as hell. Sample+synth
 
 ![image](https://user-images.githubusercontent.com/1408749/54119732-68abf500-43cc-11e9-85a5-cd630ce81f74.png)
 
+## Face The Music
+1990. Commercial. 8 voices with supposedly powerful "SEL" (Sound Effect Language - 50 commands)
 
-
-
-****
-
-
-# Honourable mentions
-
-## "Face The Music" (1990)
-8 voices with supposedly powerful "SEL" (Sound Effect Language - 50 commands)
-
-Can't actually play these files...
+Can't even play these files...
 
 ![image](https://user-images.githubusercontent.com/1408749/54120648-a1e56480-43ce-11e9-8799-7d57ae50ec28.png)
-
-
-
-
 
 ## GlueMon
 1990 Lars Malmborg. Seems capable producing small files. No samples? Has noise generator maybe. No wavetravelling? Also no screenshots or code or format descriptions. But seems like a pure chiptune-like format.
 
-## Hippel + TMFX
-No tracker but has some disassembled code and format stuff.
+## TMFX
+No tracker but has some disassembled code and format stuff. Hippel's routines also seem to use "TMFX", so combining that here.
 
 https://www.exotica.org.uk/wiki/TFMX
 https://www.exotica.org.uk/wiki/Hippel
@@ -173,14 +173,12 @@ http://ftp.amigascne.org/pub/amiga/Sound/Medley_Sound_Editor.lha
 https://www.exotica.org.uk/wiki/Future_Player
 
 
-## Jeron Tel / MoN
-
+## Jeron Tel
 https://www.exotica.org.uk/wiki/Jeroen_Tel_(format)
 
 https://www.exotica.org.uk/wiki/M.O.N_New
 
 ## SUNTronic
-
 Source-code based format, no tracker.. just made in a text editor. Seems to be entirely synthetic too.
 
 http://www.enzocage.de/?p=463
@@ -189,8 +187,6 @@ http://www.enzocage.de/?p=463
 1992 Braintrace (who made Sonic Arranger). 
 
 http://ftp.amigascne.org/pub/amiga/Sound/Synthesis42_1stRelease.lha
-
-
 
 ## StoneTracker
 No synthetic instruments, but has interesting ideas and lots of docs.
