@@ -22,7 +22,7 @@
 * [SUNTronic](#SUNTronic)
 * [Synthesis](#Synthesis)
 * [StoneTracker](#StoneTracker)
-* []()
+* [Music Assembler](#Music-Assembler)
 
 ## AHX
 1996 Abyss. Nuff said. 4 channels, entirely synthetic, and uses pattern matrix.
@@ -192,3 +192,8 @@ http://ftp.amigascne.org/pub/amiga/Sound/Synthesis42_1stRelease.lha
 No synthetic instruments, but has interesting ideas and lots of docs.
 
 ![image](https://user-images.githubusercontent.com/1408749/54128009-7750d700-43e1-11e9-87f2-d164c09a0242.png)
+
+## Music Assembler
+1990. Not sure if it has any synth stuff.
+
+![image](https://user-images.githubusercontent.com/1408749/54131008-ddd8f380-43e7-11e9-9ef8-43b39dafb808.png)
