@@ -166,15 +166,6 @@ https://www.exotica.org.uk/wiki/Hippel
 
 https://web.archive.org/web/20071013185840/http://www.exotica.org.uk/source/replays/HIP-Hippel/Hippel.s
 
-
-## InStereo!
-ftp://ftp.untergrund.net/users/buzz/exotica/development/format_descriptions/is/	
-
-http://ftp.amigascne.org/pub/amiga/Sound/InStereo210d_Booth.lha	
-
-ftp://ftp.spaceballs.no/staff/Dumps/Ziphoid_Collection/afl_compact_173.adf
-
-
 ## Medley
 http://ftp.amigascne.org/pub/amiga/Sound/Medley_Sound_Editor.lha
 
@@ -192,9 +183,11 @@ Source-code based format, no tracker.. just made in a text editor. Seems to be e
 http://www.enzocage.de/?p=463
 
 ## Synthesis
-1992 Braintrace (who made Sonic Arranger). 
+1992 Braintrace (who made Sonic Arranger). The precursor to SA.
 
 http://ftp.amigascne.org/pub/amiga/Sound/Synthesis42_1stRelease.lha
+
+![image](https://user-images.githubusercontent.com/1408749/54163991-54e6aa00-4431-11e9-91df-454b7244279e.png)
 
 ## StoneTracker
 No synthetic instruments, but has interesting ideas and lots of docs.
@@ -208,3 +201,13 @@ No synthetic instruments, but has interesting ideas and lots of docs.
 
 ## David Whittaker
 David Whittaker's format used in games.
+
+
+## InStereo!
+Origin format of Synthesis, which later became Sonic Arranger. InStereo! is obsolete.
+
+ftp://ftp.untergrund.net/users/buzz/exotica/development/format_descriptions/is/	
+
+http://ftp.amigascne.org/pub/amiga/Sound/InStereo210d_Booth.lha	
+
+ftp://ftp.spaceballs.no/staff/Dumps/Ziphoid_Collection/afl_compact_173.adf
