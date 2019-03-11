@@ -149,6 +149,8 @@ https://web.archive.org/web/20071013185840/http://www.exotica.org.uk/source/repl
 
 Source-code based format, no tracker.. just made in a text editor. Seems to be entirely synthetic too.
 
+http://www.enzocage.de/?p=463
+
 ## Synthesis
 1992 Braintrace (who made Sonic Arranger). 
 
