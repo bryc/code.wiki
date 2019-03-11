@@ -3,6 +3,19 @@
 
 ![image](https://user-images.githubusercontent.com/1408749/54091231-14652e80-4354-11e9-89e6-7596578191f8.png)
 
+## Musicline Editor
+1993 Christian/Conny Cyréus. 8 voices. Sample+synth. Very capable synthetic instruments.
+
+![image](https://user-images.githubusercontent.com/1408749/54126326-a5341c80-43dd-11e9-8899-bdcae42c0f41.png)
+
+
+## OctaMED
+1990 Teijo Kinnunen. Mostly a ProTracker clone (Uses pattern order system), but has synthetic instruments.
+
+https://raw.githubusercontent.com/cpressey/MMD0-tools/master/doc/MED-Format.txt
+
+![image](https://user-images.githubusercontent.com/1408749/54127349-f0e7c580-43df-11e9-830e-995defa3dbf5.png)
+
 
 ## SoundMon
 Brian Postma, 1989. 15 sample+synth ins, pattern matrix.
@@ -24,7 +37,7 @@ Formats:
 ![image](https://user-images.githubusercontent.com/1408749/54089555-6d2acc00-4340-11e9-8986-181cc184d2f1.png)
 
 ## Digital Mugician 
-1990 Thalamus Software. Not sure if synthetic (seems mostly samples), but it's also pattern-matrix. Might be able to "draw" waveforms?
+1990 Thalamus Software (Reinier van Vliet). Not sure if synthetic (seems mostly samples), but it's also pattern-matrix. Might be able to "draw" waveforms?
 
 file extensions are .dmu and .mug.
 
@@ -42,5 +55,108 @@ https://www.exotica.org.uk/wiki/Future_Composer_(amiga)
 ## Art of Noise
 1993 Bastian Spiegel (Twice/Lego). 4/8 voices. Sample+synth. Uses traditional ProTracker-like sequences.
 
-
 ![image](https://user-images.githubusercontent.com/1408749/54091206-b0426a80-4353-11e9-9cf9-8ee441717e75.png)
+
+## Delta Music
+1989 Bent Nielsen.
+
+https://www.exotica.org.uk/wiki/DeltaMusic
+
+![image](https://user-images.githubusercontent.com/1408749/54091273-dc122000-4354-11e9-8a9e-e1bd1acb6412.png)
+
+
+## Sidmon
+
+1989 by Reinier van Vliet (Rhino/Team Hoi). Sample+synth. 
+
+https://www.exotica.org.uk/wiki/Sidmon
+
+![image](https://user-images.githubusercontent.com/1408749/54091462-a0785580-4356-11e9-80e7-fb02242905ac.png)
+
+
+## Sonic Arranger
+1990 BrainTrace Design. Shareware. 4 channels, sample+synth. Seems decent actually, but not supported in FlodJS, and barely any code online.
+
+Repository: ftp://ftp.untergrund.net/users/buzz/exotica/development/format_descriptions/sonic/
+
+File parser: https://github.com/IllidanS4/AmiMus/blob/master/SonicArranger.cs
+
+![image](https://user-images.githubusercontent.com/1408749/54112206-02b77180-43bc-11e9-9586-0a5e4dc1b613.png)
+
+## AProSys
+
+1989 Petter Urkedal. 4 chan, sample+synth. Can't tell if it uses a pattern matrix. But very obscure format. Has potential though, has some filter stuff going on.
+
+https://www.exotica.org.uk/wiki/AProSys
+
+![image](https://user-images.githubusercontent.com/1408749/54119492-d99edd00-43cb-11e9-9097-b643fd460d28.png)
+
+
+## Fred Editor
+
+1989 Frédéric Hahn. Samples+synth. Pattern matrix but no transpose. 
+
+![image](https://user-images.githubusercontent.com/1408749/54120681-bd506f80-43ce-11e9-88d4-d7e628f596b3.png)
+
+## JamCracker
+1991 M Gemmel. Sample+synth. 
+
+https://www.exotica.org.uk/wiki/JamCracker
+
+![image](https://user-images.githubusercontent.com/1408749/54122653-07881f80-43d4-11e9-9d7c-7cb2dc4da4e3.png)
+
+
+
+## EarAche
+1990 Morten Groulef. Obscure as hell. Sample+synth
+
+![image](https://user-images.githubusercontent.com/1408749/54119732-68abf500-43cc-11e9-85a5-cd630ce81f74.png)
+
+
+
+
+****
+
+
+# Honourable mentions
+
+## "Face The Music" (1990)
+8 voices with supposedly powerful "SEL" (Sound Effect Language - 50 commands)
+
+Can't actually play these files...
+
+![image](https://user-images.githubusercontent.com/1408749/54120648-a1e56480-43ce-11e9-8799-7d57ae50ec28.png)
+
+
+
+
+
+## GlueMon
+1990 Lars Malmborg. Seems capable producing small files. No samples? Has noise generator maybe. No wavetravelling? Also no screenshots or code or format descriptions. But seems like a pure chiptune-like format.
+
+## Hippel + TMFX
+No tracker but has some disassembled code and format stuff.
+
+https://www.exotica.org.uk/wiki/TFMX
+https://www.exotica.org.uk/wiki/Hippel
+
+https://web.archive.org/web/20071013185840/http://www.exotica.org.uk/source/replays/HIP-Hippel/Hippel.s
+
+
+## InStereo!
+
+## SUNTronic
+
+Source-code based format, no tracker.. just made in a text editor. Seems to be entirely synthetic too.
+
+## Synthesis
+1992 Braintrace (who made Sonic Arranger). 
+
+http://ftp.amigascne.org/pub/amiga/Sound/Synthesis42_1stRelease.lha
+
+
+
+## StoneTracker
+No synthetic instruments, but has interesting ideas and lots of docs.
+
+![image](https://user-images.githubusercontent.com/1408749/54128009-7750d700-43e1-11e9-87f2-d164c09a0242.png)
