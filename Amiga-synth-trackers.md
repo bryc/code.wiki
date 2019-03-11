@@ -1,3 +1,13 @@
+* [AHX](#ahx)
+* [AHX](#ahx)
+* [AHX](#ahx)
+* [AHX](#ahx)
+* [AHX](#ahx)
+* [AHX](#ahx)
+* [AHX](#ahx)
+* [AHX](#ahx)
+
+
 ## AHX
 1996 Abyss. Nuff said. 4 channels, entirely synthetic, and uses pattern matrix.
 
@@ -74,6 +84,12 @@ https://www.exotica.org.uk/wiki/Sidmon
 ![image](https://user-images.githubusercontent.com/1408749/54091462-a0785580-4356-11e9-80e7-fb02242905ac.png)
 
 
+## Sidmon II
+1990 Unknown/DOC. 
+
+![image](https://user-images.githubusercontent.com/1408749/54129789-6b671400-43e5-11e9-9e6e-089de14da3e4.png)
+
+
 ## Sonic Arranger
 1990 BrainTrace Design. Shareware. 4 channels, sample+synth. Seems decent actually, but not supported in FlodJS, and barely any code online.
 
@@ -144,6 +160,24 @@ https://web.archive.org/web/20071013185840/http://www.exotica.org.uk/source/repl
 
 
 ## InStereo!
+ftp://ftp.untergrund.net/users/buzz/exotica/development/format_descriptions/is/	
+
+http://ftp.amigascne.org/pub/amiga/Sound/InStereo210d_Booth.lha	
+
+ftp://ftp.spaceballs.no/staff/Dumps/Ziphoid_Collection/afl_compact_173.adf
+
+
+## Medley
+http://ftp.amigascne.org/pub/amiga/Sound/Medley_Sound_Editor.lha
+
+https://www.exotica.org.uk/wiki/Future_Player
+
+
+## Jeron Tel / MoN
+
+https://www.exotica.org.uk/wiki/Jeroen_Tel_(format)
+
+https://www.exotica.org.uk/wiki/M.O.N_New
 
 ## SUNTronic
 
