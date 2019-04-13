@@ -49,3 +49,13 @@ Here are some potential improvements.
 6. Fixed Frequency mode, or other features from DX11 (pitch envelope etc)?
 7. Ring modulation.
 8. Increase number of operator waveforms from 4 to 8.
+9. Panning (note that this could simply be a track effect.)
+
+# Track effects
+
+OPL has a vibrato and tremolo switch built into the instrument. I consider these non-essential, because ideally you would switch them on and off during a performance. Such a value could simply be an 'initial value' defined elsewhere, we could merely hard-code the default value to being off, and allow it to be enabled not as an instrument parameter but a track effect. The same could be said for panning. Stereo effects can be interesting but they are part of a performance, not an instrument. Envelopes are also traditionally static, although there are definitely situations where attack/decay time would change during a performance. If required, ADSR parameters could be modified at a per-note basis.
+
+The most interesting aspect of OPLL to modulate is the Feedback and Modulator's Total Level. These can probably also be modified at a per-tick basis since they are not time-based values. 
+
+For LFO based effects, I want one LFO per instrument (channel?), none of that global LFO garbage. OPL's hardware LFO is very limited and can be simply replaced with a software LFO like some DOS trackers do.  I will have to see where to put the LFO speed/depth values. Seems ProTracker's two nibbles pretty much cover the LFO speed/depth.
+
