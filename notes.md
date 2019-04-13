@@ -15,8 +15,6 @@ In total, 3 custom Fourier waveforms can be defined in 8 bytes. So if required, 
 
 I was originally thinking of making a 4-op FM synth. But I think there is serious untapped potential left in 2-op.
 
-
-
 Inspired by OPLL, a stripped down variant of OPL2, I created my own fantasy parameter list where each instrument is 6 bytes. Despite being 2 bytes less than OPLL, it actually has more potential. But it comes at a cost, things had to be removed.
 
 1. `EGT` bit is removed. It's ultimately useless when a sequencer can just send a 'note off' command. It was probably intended for drums to be used a 'step sequencer'-like rhythm section where 'note off' isn't a concept.
@@ -26,8 +24,25 @@ Inspired by OPLL, a stripped down variant of OPL2, I created my own fantasy para
 5. `VB` bit is removed. This controlled a vibrato effect via pitch modulation. Same issue as `AM`. It's better done in software. Come to think of it, since I'm writing this synth from scratch, I may end up readding these back to the instrument settings.. but it will be a sequencer-controlled setting to give expression to the music.
 6. `SL` is reduced from 4 bits to 3 bits. Don't know if this was a bad idea, but it saves 2 bits. I kind of figured that 8 sustain levels would be enough rather than 16. I can just pick the most useful of the 16 as the 8 values.
 7. `RR` is reduced from 4 bits to 3 bits, saving 2 bits again. RR is not a super crucial part of the envelope, so 8 values is probably fine? I'll have to see.
-
-I was also thinking of reducing TL from 6 bits to 5.. but i'll leave it for now.
+8. Reduction of `TL` from 6 bits to 5. Had to be done. I don't think it should be an issue, but something to keep an eye on.
 
 These reductions allow for the re-inclusion of `ALG` and 2 bits each for the `WS`.
 
+One of the reasons the creators of OPLL removed `ALG` was because of the removal of the carrier's `TL` parameter. In FM mode, the modulator's TL does not control the patch's volume. Instead, there is a special area which controls the volume of the instrument. By reintroducing `ALG` and using the additive algorithm, the modulator's TL is now its own volume. We can link this TL value to the carrier's TL, and so both operator's volume are controlled by the same parameter, but this produces 2 problems.
+
+1. Low `TL` values mean low volume. The additive mode is useful because `FB` still works, and is affected by `TL`. The solution would be to reintroduce a secondary `TL` parameter, like in OPL2. But this would take up 6 bits.
+2. Linking both operator's volume to the same value means less editing potential. When unlinked, one has finer control of the overall patch feel.
+
+****
+
+Ideally I'd like to use the full 8 bytes. One immediate improvement I can think of is the inclusion of a secondary feedbcak loop for the carrier. The self-modulation can actually sound quite nice, and interacts with the TL values nicely.
+
+Adding a second 5-bit `TL` and a second `FB` requires a full byte. So 9 bits left only.
+
+Here are some potential improvements.
+
+1. Increase resolution of Decay Rate by 1 bit. 32 steps instead of 16 - more in line wit OPM/DX21.
+2. Increase resolution of Feedback by 1 bit. 16 steps instead of 8 (8 is pretty small, but even the DX7 used this).
+3. Implement `SR` would be useful. Would require 8 or 10 bits... but can we simulate it with a `SUS` bit, from MA-3 series?
+4. Implement `DT2` to complement `MUL`. Would require 6 bits.
+5. Implement `DT`, detune feature. Would require 8 bits too.
