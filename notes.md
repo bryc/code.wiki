@@ -48,3 +48,4 @@ Here are some potential improvements.
 5. Implement `DT`, detune feature. Would require 8 bits too.
 6. Fixed Frequency mode, or other features from DX11 (pitch envelope etc)?
 7. Ring modulation.
+8. Increase number of operator waveforms from 4 to 8.
