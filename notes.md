@@ -44,5 +44,7 @@ Here are some potential improvements.
 1. Increase resolution of Decay Rate by 1 bit. 32 steps instead of 16 - more in line wit OPM/DX21.
 2. Increase resolution of Feedback by 1 bit. 16 steps instead of 8 (8 is pretty small, but even the DX7 used this).
 3. Implement `SR` would be useful. Would require 8 or 10 bits... but can we simulate it with a `SUS` bit, from MA-3 series?
-4. Implement `DT2` to complement `MUL`. Would require 6 bits.
+4. Implement `DT2` to compliment `MUL`. Would require 6 bits. Otherwise, use MA7's `MUL` list maybe? or a better list.
 5. Implement `DT`, detune feature. Would require 8 bits too.
+6. Fixed Frequency mode, or other features from DX11 (pitch envelope etc)?
+7. Ring modulation.
