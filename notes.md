@@ -1,18 +1,22 @@
 # Synth notes
 
-I came up with a versatile waveform generator format that only requires 1 byte per waveform.
+I came up with a versatile waveform generator format that only requires 1 byte per waveform. 2 bits select the wave mode, and 6 bits control the self-modulation or 'color' of the tone. This should allow for a lot of tone variations, and can add expression when modified in real-time. I'd have to implement the modulator functions in an AudioWorklet probably.
 
-| V | Description    | Color value |
+| W | Description    | Color value |
 | - | -------------- | ----------- |
 | 0 | Pulse          | Controls PWM
 | 1 | Tri-Saw        | Modulates between a triangle
 | 2 | Sine+Harmonics | Modulates a sine through a harmonic series
-| 3 | Noise          | Not sure. Maybe swap between noise and a 'random' wavetable?
-
-
+| 3 | Noise          | * Not sure. Maybe swap between noise and a ['random' wavetable](https://clyp.it/ij3qmr2y)?
 
 * 3 ways to modulate noise : bit-reduce, mix with tone, lowpass/highpass filter. This sort of modulation is usually covered by the input frequency though. Maybe support an oscillator 'mixing mode'.
 
+The beauty of this is that it can be implemented as a track effect, bypassing the need for an instrument table (but even then, the instrument table could be quite small). 
+
+Things I'd like to add
+
+- Filter
+- FM.. self-feedback? 
 
 # FM notes
 
