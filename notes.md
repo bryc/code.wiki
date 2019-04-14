@@ -9,7 +9,7 @@ I came up with a versatile waveform generator format that only requires 1 byte p
 | 2 | Sine+Harmonics | Modulates a sine through a harmonic series
 | 3 | Noise          | * Not sure. Maybe swap between noise and a ['random' wavetable](https://clyp.it/ij3qmr2y)?
 
-* 3 ways to modulate noise : bit-reduce, mix with tone, lowpass/highpass filter. This sort of modulation is usually covered by the input frequency though. Maybe support an oscillator 'mixing mode'. [Here](https://clyp.it/1tfqofzk) shows a noise-based rhythm made on a soundchip designed in 1978, it has to at least match these capabilities.
+* 3 ways to modulate noise : bit-reduce, mix with tone, lowpass/highpass filter. This sort of modulation is usually covered by the input frequency though. Maybe support an oscillator 'mixing mode'. [Here](https://clyp.it/1tfqofzk) shows a noise-based rhythm made on a soundchip designed in 1978, it has to at least match these capabilities. Perhaps we can free up the 4th waveform slot for something more useful, and have the noise generator work by being 'mixed' in with the tone.
 
 
 
