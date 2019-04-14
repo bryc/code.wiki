@@ -1,3 +1,22 @@
+# Synth notes
+
+I came up with a versatile waveform generator format that only requires 1 byte per waveform.
+
+| V | Description    | Color value |
+| - | -------------- | ----------- |
+| 0 | Pulse          | Controls PWM
+| 1 | Tri-Saw        | Modulates between a triangle
+| 2 | Sine+Harmonics | Modulates a sine through a harmonic series
+| 3 | Noise          | Not sure. Maybe swap between noise and a 'random' wavetable?
+
+
+
+* 3 ways to modulate noise : bit-reduce, mix with tone, lowpass/highpass filter. This sort of modulation is usually covered by the input frequency though. Maybe support an oscillator 'mixing mode'.
+
+
+# FM notes
+
+
 ```js
 var w0=new Float32Array([0, 1, 3/6, 1/6, 3/6, 0]),
     w1=new Float32Array([0, 1, 0, 0, 1, 0, 1/3, 1/3, 1]),
