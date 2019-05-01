@@ -34,8 +34,10 @@
 
 ![image](https://user-images.githubusercontent.com/1408749/54091231-14652e80-4354-11e9-89e6-7596578191f8.png)
 
-## PreTracker
-2019 Abyss. Successor to AHX. Seems to be entirely synthetic (samples generated at runtime), although file size is not as small as AHX. Seems very capable. Should be released publically in April.
+## PreTr4cker
+2019 Abyss. A "Crosstracker" (compose on Windows, plays back on Amiga), by the same group that did AHX. It is synthetic (samples generated at runtime), although file size is not as small as AHX. Seems very capable.
+
+![image](https://user-images.githubusercontent.com/1408749/57010702-1c12b800-6bcc-11e9-82f4-fb6232e4aebd.png)
 
 ## Musicline Editor
 1993 Christian/Conny Cyréus. 8 voices. Sample+synth. Very capable synthetic instruments.
