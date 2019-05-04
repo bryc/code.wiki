@@ -23,6 +23,15 @@ Things I'd like to add
 - Filter
 - FM.. self-feedback? 
 
+
+## Quick Update
+
+The above waveform generator is probably not all that practical. I decided on something more practical:
+
+Essentially, you take two oscillators which can be sine, square, triangle or sawtooth. It can also be a periodic fourier waveform. Then you combine the two, with the second one inverting the first, with a variable delay. This creates a "pulse-width" effect. Depending on the combination of waveforms, different tones can be produced. Detuning the second oscillator can produce an interesting phase effect.
+
+I also have defined a secondary mode for the fourier waveforms, which generate randomized, incremental harmonics, which can be pretty useful.
+
 # FM notes
 
 
