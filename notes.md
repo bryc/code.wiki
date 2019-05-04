@@ -1,6 +1,6 @@
 # Synth notes
 
-I came up with a versatile waveform generator format that only requires 1 byte per waveform. 2 bits select the wave mode, and 6 bits control the self-modulation or 'color' of the tone. This should allow for a lot of tone variations, and can add expression when modified in real-time. I'd have to implement the modulator functions in an AudioWorklet probably.
+I came up with a versatile waveform generator format that only requires 1 byte per waveform. 2 bits select the wave mode, and 6 bits control the self-modulation or 'color' of the tone. This should allow for a lot of tone variations, and can add expression when modified in real-time.
 
 | W | Description    | Color value |
 | - | -------------- | ----------- |
