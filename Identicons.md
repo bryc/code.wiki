@@ -199,6 +199,24 @@ Hmm, some of these patterns don't conform to the 9-block pattern:
 
 6, 7, 9, A, F and H are incompatible and follow a different pattern. Maybe these alternate patterns can be used as separate modes?
 
+# Inspiration from stitchwork
+
+While quilting deals with a lot with geometric shapes, stitching appears more like pixels in a grid.
+
+Inspired by hungarian stitching, Martin Schneider came up with this identicon scheme in 2012:
+
+![image](https://user-images.githubusercontent.com/1408749/64232695-71374100-cec0-11e9-8a87-e451e84787d5.png)
+
+It's quite simple. A 5x4 grid is rotated around the canvas, leaving a centerpiece. Each corner contains the same pattern, simply rotated. However, the way the pattern is generated here might indicate further symmetry on the diagonal axis.
+
+Another example ([Invaders](http://www.algorithmic-worlds.net/info/info.php?page=pg-invaders)) has a 5x3 grid but a 2x2 centerpiece:
+
+![image](https://user-images.githubusercontent.com/1408749/64233706-cbd19c80-cec2-11e9-88cc-385308fbe765.png)
+
+Again, it is a simple random pattern repeating, rotated 90 degrees each time.
+
+<!-- #### honestly dont know why these comments are all the way here #### -->
+
 <!-- For example, your e-mail address could be represented as 
 
 A guy called Don Park "invented" the identicon in 2007, but to say that would be unfair to his inspiration.
