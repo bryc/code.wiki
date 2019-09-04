@@ -163,6 +163,7 @@ A good thing about using triangles is that they can overlap and sometimes make o
 However I'm wondering if it's too "busy", or too many pixels. It's a 11x11 grid, and the triangles can sometimes be hard to see at smaller resolutions. I also am on the fence on whether **pixels work better**:
 
 ![image](https://user-images.githubusercontent.com/1408749/44135563-9091eb44-a037-11e8-8593-3d260853a48d.png)
+_Icons are the same color/pattern, but displayed in pixel (left) and triangle (right) mode._
 
 **Ideas to improve design**:
 1. Use 9x9 and 8x8 grids (4x4 blocks), which should look better at low res (32x32).
