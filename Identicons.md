@@ -134,6 +134,9 @@ This is also the general design behind [blockies](https://github.com/download13/
 And as a bonus, a more recent take of my own (I call them pixibuds):
 
 ![image](https://user-images.githubusercontent.com/1408749/44201988-b43d3f80-a118-11e8-8025-80d2c59a7c2e.png)
+
+The main difference is that there are two layers of random pixels, one covering the other, each with their own unique color. The reflection shares the same colors, but the contrast is slightly adjusted to make it a bit shiny.
+
 ****
 
 **Moving forward**, I tried to add triangles to the original design:
