@@ -51,7 +51,7 @@ Time for Don Park's contribution. Starting with the stuff from 2004, sadly limit
 
 According to Don Park's technical info, there are 3 bits for the center piece and 7 bits each for the corner and side shape. That would seem to indicate 8 center shapes and 127 shapes for the other two. That would indicate 129,032 unique patterns (127×127×8). Seems promising, sure. But the lack of documentation prevents me from understanding the implementation.
 
-What I can verify is that all but one of Jared's 16-shape set is present in the example. It uses a new development: Inverted shapes. Essentially a new shape is created from the negative space of the original shape, and the original shape becomes negative space.  This technique may have a caveat that produces duplicate shapes. But more on that later.
+What I can verify is that all but one of Jared's 16-shape set is present in the above example. It also uses a new development: Inverted shapes. Essentially a new shape is created from the negative space of the original shape, and the original shape becomes negative space.  This technique may have a caveat that produces duplicate shapes. But more on that later.
 
 I've counted 6 shapes for center pieces. Indeed, it takes 3 bits to store the number 6. I've also counted 11 symmetric shapes. and 4 non-symmetric shapes. 15 in total. The 11 symmetric shapes have inversions. And 2 of the non-symmetric have inversions.
 
