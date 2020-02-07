@@ -206,7 +206,8 @@ David Whittaker's format used in games.
 
 
 ## InStereo!
-Origin format of Synthesis, which later became Sonic Arranger. InStereo! is obsolete.
+Origin format of Synthesis, which later became Sonic Arranger. InStereo! is obsolete. Screenshot is of InStereo_2.10d.
+![image](https://user-images.githubusercontent.com/1408749/74071518-27540900-49d2-11ea-89fa-bd9d3f38987f.png)
 
 ftp://ftp.untergrund.net/users/buzz/exotica/development/format_descriptions/is/	
 
