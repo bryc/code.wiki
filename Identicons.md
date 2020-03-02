@@ -105,6 +105,7 @@ Have basically no info on this one. Even the screenshot might be inaccurate. [A 
 
 ****
 
+<!-- 
 ### My contributions
 
 Now for something completely different. Pixel buffers. This is what GitHub's identicons look like (I added the lines of symmetry):
@@ -227,3 +228,4 @@ In January 2007 Don Park coined the term identicon. Originally designed t soon s
 
 <!-- a flash-based pattern generator called Nine Block made in 2002. In fact, he also made a 5x5 "space invaders" icon generator before GitHub even did it. -->
 
+-->
