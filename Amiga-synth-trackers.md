@@ -11,6 +11,7 @@
 * [Sidmon](#Sidmon)
 * [Sidmon II](#Sidmon-II)
 * [Sonic Arranger](#Sonic-Arranger)
+* [Synth Pack](#Synth-Pack)
 * [AProSys](#AProSys)
 * [Fred Editor](#Fred-Editor)
 * [JamCracker](#JamCracker)
@@ -122,6 +123,11 @@ Repository: ftp://ftp.untergrund.net/users/buzz/exotica/development/format_descr
 File parser: https://github.com/IllidanS4/AmiMus/blob/master/SonicArranger.cs
 
 ![image](https://user-images.githubusercontent.com/1408749/54112206-02b77180-43bc-11e9-9586-0a5e4dc1b613.png)
+
+
+## Synth Pack
+1989-1992 Karsten Obarski. 4 channels, subsongs. sample+synth. 
+
 
 ## AProSys
 
