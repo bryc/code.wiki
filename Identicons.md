@@ -101,7 +101,7 @@ This is "PHP Identicon":
 
 ![image](https://user-images.githubusercontent.com/1408749/43708249-0b2ddf0e-9938-11e8-8bd8-9ef09e876dee.png)
 
-Have basically no info on this one. Even the screenshot might be inaccurate. [A port to JS](http://francisshanahan.com/index.php/identicon5/), [Original PHP implementation](https://pastebin.com/uS93dD9Q).
+Have basically no info on this one. Even the screenshot might be inaccurate. [A port to JS](https://github.com/FrancisShanahan/Identicon5), [Original PHP implementation](https://pastebin.com/uS93dD9Q).
 
 ****
 
