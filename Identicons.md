@@ -101,7 +101,20 @@ This is "PHP Identicon":
 
 ![image](https://user-images.githubusercontent.com/1408749/43708249-0b2ddf0e-9938-11e8-8bd8-9ef09e876dee.png)
 
-Have basically no info on this one. Even the screenshot might be inaccurate. [A port to JS](https://github.com/FrancisShanahan/Identicon5), [Original PHP implementation](https://pastebin.com/uS93dD9Q).
+Based on Don Park's code. Originally posted on [SourceForge](https://identicons.sourceforge.io/) in 2009. [A port to JS](https://github.com/FrancisShanahan/Identicon5), [Original PHP implementation](https://pastebin.com/uS93dD9Q).
+
+
+This is "qidenticon.py" or "identicon.py":
+
+![image](https://raw.githubusercontent.com/jakobvarmose/go-qidenticon/master/sample.png)
+
+This is very similar to the previous, posted to [GitHub](https://github.com/shnjp/identicon/blob/master/identicon.py) in 2010 (2009?). qidenticon was based on it and made in 2013.
+
+https://github.com/shnjp/identicon/blob/master/identicon.py
+https://github.com/Bitmessage/PyBitmessage/blob/master/src/qidenticon.py
+
+Sample image is specifically taken from: https://github.com/jakobvarmose/go-qidenticon. There's also a slightly modified fork: https://github.com/fivenp/go-identicon.
+
 
 ****
 
