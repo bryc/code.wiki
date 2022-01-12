@@ -71,12 +71,13 @@ Formats:
 ### BSEditor 0.3 (Win, 2000)
 ![image](https://user-images.githubusercontent.com/1408749/54089555-6d2acc00-4340-11e9-8986-181cc184d2f1.png)
 
-## Mugician 
+## Digital Mugician 
 1990 Thalamus Software (Reinier van Vliet). Not sure if synthetic (seems mostly samples), but it's also pattern-matrix. Might be able to "draw" waveforms?
 
 file extensions are .dmu and .mug.
 
 https://www.exotica.org.uk/wiki/Mugician
+![image](https://user-images.githubusercontent.com/1408749/149044301-6dfb3075-6776-4ec3-9de8-75845e360192.png)
 ![enlarge](https://user-images.githubusercontent.com/1408749/54090960-758b0300-4350-11e9-97a8-d7c7ed8ac7fc.jpg)
 
 
