@@ -6,7 +6,7 @@
 * [Art of Noise](#Art-of-Noise)
 * [OctaMED](#OctaMED)
 * [SoundMon](#SoundMon)
-* [Mugician](#Mugician)
+* [Digital Mugician](#Digital-Mugician)
 * [Delta Music](#Delta-Music)
 * [Sidmon](#Sidmon)
 * [Sidmon II](#Sidmon-II)
