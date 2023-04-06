@@ -141,8 +141,6 @@ Adler-32 on the other hand, is a slight modification (supposedly better). It rea
 # BSD checksum
 
 ![image](https://user-images.githubusercontent.com/1408749/230278820-1dc9f55d-6417-446a-937f-010e91d8eb35.png)
-![image](https://user-images.githubusercontent.com/1408749/230279804-b6c12f52-d790-4fa1-b788-95b1cc6566df.png)
-
 
 ```js
 function f(data, h = 0) {
