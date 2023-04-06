@@ -110,8 +110,8 @@ The Fletcher checksum is a variant of the ADC checksum, which incorporates the c
 It's purpose is to essentially achieve position-dependence, meaning the order of the input bytes matter, whereas this is not relevant in most checksums. This is similar to ROL ADC checksum.
 
 # Fletcher-32 and Adler-32
-![image](https://user-images.githubusercontent.com/1408749/230283398-d158d574-f517-4ac0-895d-ebabe34b9de3.png)
-![image](https://user-images.githubusercontent.com/1408749/230282543-8f46c01e-422b-4d39-a057-078853403821.png)
+![image](https://user-images.githubusercontent.com/1408749/230284056-92737e93-4aed-4881-b8a4-10ba142fd498.png)
+
 ```
 // Fletcher-32 (Left)
 function f(data, h1 = 0, h2 = 0) {
@@ -145,22 +145,11 @@ Adler-32 on the other hand, is a slight modification (supposedly better). It rea
 
 
 ```js
-// Original BSD checksum
 function f(data, h = 0) {
   for(let i = 0, ch; i < 4; i++, data >>>= 8)
     ch = data & 0xFF,
     h = (h >>> 1) | (h << 15),
     h = (h + ch) & 0xFFFF;
-
-  return h;
-}
-
-// BSD checksum which also adds carry
-function f(data, h = 0) {
-  for(let i = 0, ch; i < 4; i++, data >>>= 8)
-    ch = data & 0xFF,
-    h = (h >>> 1) | (h << 15),
-    h = (h + ch) % 0xFFFF;
 
   return h;
 }
@@ -171,5 +160,3 @@ The BSD checksum is nearly identical to the ROL ADC checksum.  However, it uses 
 Upon closer inspection, it appears ROR may over a few advantages over ROL, as it does appear to accumulate sooner in the higher bits, because we're shifting the LSB straight into the MSB.
 
 I will note however, that the left-shift operation is the most significant aspect of this operation. The right-shift operation, simply prevents losing the bit overflow.
-
-I present a second version, which differs in that it performs addition of the carry bit as well. No clue which one is "better" here though.
