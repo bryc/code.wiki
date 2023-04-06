@@ -116,7 +116,7 @@ It's purpose is to essentially achieve position-dependence, meaning the order of
 
 
 ```js
-// Original BSD-16
+// Original BSD checksum
 function f(data, h = 0) {
   for(let i = 0, ch; i < 4; i++, data >>>= 8)
     ch = data & 0xFF,
@@ -126,7 +126,7 @@ function f(data, h = 0) {
   return h;
 }
 
-// BSD-16 which also adds carry
+// BSD checksum which also adds carry
 function f(data, h = 0) {
   for(let i = 0, ch; i < 4; i++, data >>>= 8)
     ch = data & 0xFF,
