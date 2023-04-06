@@ -111,7 +111,6 @@ It's purpose is to essentially achieve position-dependence, meaning the order of
 
 # Fletcher-32 and Adler-32
 ![image](https://user-images.githubusercontent.com/1408749/230283398-d158d574-f517-4ac0-895d-ebabe34b9de3.png)
-
 ![image](https://user-images.githubusercontent.com/1408749/230282543-8f46c01e-422b-4d39-a057-078853403821.png)
 ```
 // Fletcher-32 (Left)
