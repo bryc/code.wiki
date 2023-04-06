@@ -1,0 +1,112 @@
+Now that I learned how to generate these lil diagrams, I can compare my various algorithms. Now, one thing to note, is that these graphs really only tell you how _distinguishable from random_ they ares (that is, how biased). If a hash is biased, it doesn't necessarily mean it will fail collision tests. These tests are also quite strict. Some algorithms may still _look random_ when hash bits are plotted as pixels, yet display glaring biases when tested strictly.
+
+First info about the test. 1,048,575 random 32-bit numbers are generated in the main loop - these are the _samples_ for the test. These samples serve as the input data to our function. Some of these algorithms are tested as integer hashing functions, also known as "mixing functions", which is often the final step of a hash.  Though most are tested as complete hash functions, because the _input combining step_ often serves as a partial mixing step. In this case, the 32-bit random number is effectively interpreted as 4 subsequent bytes or chars.
+
+So, with that of the way, let's start.
+
+
+# XOR checksum
+
+![image](https://user-images.githubusercontent.com/1408749/230244216-f356eb16-ebd5-4134-a077-99714e56ab8d.png)
+
+
+```js
+ function f(data, h = 0) {
+  for(let i = 0, ch; i < 4; i++, data >>>= 8)
+    ch = data & 0xFF,
+    h ^= ch;
+
+  return h;
+}
+```
+
+Arguably the simplest logical operation for computers to do, and forms an important component of larger algorithms--particularly encryption (because it is a simple yet effective reversible operation). It simply performs a _XOR Sum_ of all the input bytes. The result is effectively just 8 parity bits.
+
+According to [this paper](https://users.ece.cmu.edu/~koopman/thesis/maxino_ms.pdf), it is less effective at error detection than addition as an 8-bit checksum (which what it is being tested as in the avalanche diagram).
+
+# ADD checksum / ADC checksum
+
+![image](https://user-images.githubusercontent.com/1408749/230246499-027bbb00-dbce-4c23-af92-5b51e8d2a42f.png)
+
+```js
+// Left: Add
+function f(data, h = 0) {
+  for(let i = 0, ch; i < 4; i++, data >>>= 8)
+    ch = data & 0xFF,
+    h += ch, h &= 0xFF;
+
+  return h;
+}
+// Left: Add with Carry
+function f(data, h = 0) {
+  for(let i = 0, ch; i < 4; i++, data >>>= 8)
+    ch = data & 0xFF,
+    h += ch, h &= 0xFF;
+
+  return h;
+}
+```
+
+This is simple addition. Each input byte gets added to the total sum. In an 8-bit checksum, any time the final sum exceeds 255, the last carry bit is ignored.
+
+A variant of this checksum from the world of low-level assembly is the ADC checksum. It effectively _adds_ the carry bit into the result. The idea being that this adds another layer of unpredictability (to an extent). It is hard to emulate in modern languages, though a Modulo 255 instead of Modulo 256 effectively emulates the math correctly. In assembly, sometimes the carry bit is altered during a comparison, so it ends up taking two instructions (`add n + aci 0` instead of one (`adc n`) to "force" the intended result.
+
+It's sometimes called "one's complement addition", though that can be confused with other concepts so I try to avoid it. It's _marginally_ better as a checksum? But I haven't verified that yet and there's conflicting information.
+
+
+
+# ROL ADC checksum
+
+![image](https://user-images.githubusercontent.com/1408749/230248702-247ee2f2-5241-4a55-98d1-842ab4c5655d.png)
+
+```js
+function f(data, h = 0) {
+  for(let i = 0, ch; i < 4; i++, data >>>= 8)
+    ch = data & 0xFF,
+    h = (h << 1) | (h >>> 7),
+    h = (h + ch) % 255;
+
+  return h;
+}
+```
+
+Perhaps the best checksum possible in the fewest CPU instructions. It is effectively the `ADC`, but uses a `ROL` beforehand, which is a 'rotate left' instruction (and is technically a multiplication by 2 which also adds any carry). The original assembly code for this has been shared around on microcontroller forums, so I must assume it has its merits:
+
+8-bit ASM version (Motorola 6800)
+```nasm
+   rol sum        ; rotate sum left
+   add sum,new    ; add new byte into sum
+   adc sum,0      ; if overflow, add carry back in
+```
+16-bit ASM version (Motorola 6800)
+```asm
+         CLR A               ;Init sum = 0 (A=MSB, B=LSB)
+         CLR B
+L_DBC4   ASL B               ;16-bit sum <<= 1
+         ROL A               ;Shift MSB out to carry
+         ADC B   $00,X       ;16-bit add of $00,x plus carry -> sum
+         ADC A   #$00
+         INX                 ;Loop from $C002 to FFFF inclusive
+         CPX     #$0000
+         BNE     L_DBC4
+```
+
+
+# Fletcher-16 checksum
+![image](https://user-images.githubusercontent.com/1408749/230274973-940c3e10-1c29-4cd9-896e-c2925756a74e.png)
+```js
+function f(data, h1 = 0, h2 = 0) {
+  for(let i = 0, ch; i < 4; i++, data >>>= 8)
+    ch = data & 0xFF,
+    h2 += h1 += ch;
+
+  h1 %= 255, h2 %= 255;
+  return (h2 << 8) | h1;
+}
+```
+
+The Fletcher checksum is a variant of the ADC checksum, which incorporates the carry bits. But the difference is that it produces two sums.
+
+It's purpose is to essentially achieve position-dependence, meaning the order of the input bytes matter, whereas this is not relevant in most checksums. This is similar to ROL ADC checksum.
+
+
