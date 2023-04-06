@@ -158,3 +158,42 @@ The BSD checksum is nearly identical to the ROL ADC checksum.  However, it uses 
 Upon closer inspection, it appears ROR may over a few advantages over ROL, as it does appear to accumulate sooner in the higher bits, because we're shifting the LSB straight into the MSB.
 
 I will note however, that the left-shift operation is the most significant aspect of this operation. The right-shift operation, simply prevents losing the bit overflow.
+
+# CRC-8 / CRC-16
+![image](https://user-images.githubusercontent.com/1408749/230290372-89e4f502-5e5f-4fb3-8283-24b753d7f4d4.png)
+
+```js
+// CRC-8
+function f(data, h = 0) {
+  for(let i = 0, ch; i < 4; i++, data >>>= 8) {
+    ch = data & 0xFF,
+    h ^= ch;
+    for(let j = 0; j < 8; j++) {
+        h = h & 128 ? (h << 1) ^ 7 : h << 1;
+    }
+  }
+  return h & 0xFF; 
+}
+// CRC-16
+function f(data, h = 0) {
+  for(let i = 0, ch, t; i < 4; i++, data >>>= 8) {
+    ch = data & 0xFF,
+    t = h ^ ch,
+    t = (t ^ t << 4) & 0xFF,
+    h = (h >> 8) ^ (t << 8) ^ (t >> 4) ^ (t << 3);
+  }
+  return h; 
+}
+```
+CRC is a 'proper' error detection code. Basically, it should detect more errors than a typical checksum (only if the input data is short enough, its all highly mathematical).
+
+However, I'm unsure what's going on with this graph. I was expecting a different result with at least some darker pixels. I even verified that the implementation is right.
+
+At the very least, we're beginning to see fewer patterns in the red pixels, it does show some less-predictable stuff.
+
+For reference, I also tested (and verified) [CRC-32](https://user-images.githubusercontent.com/1408749/230292280-edf3efbc-a109-436d-b0cd-da211666178c.png). I also checked the full MurmurHash3, which appears fine. Oh well.
+
+
+****
+
+Okay then, with all of these 8-bit and 16-bit checksums out of the way, we'll focus on various iterations of simple hash functions using what I've learned.
