@@ -109,6 +109,36 @@ The Fletcher checksum is a variant of the ADC checksum, which incorporates the c
 
 It's purpose is to essentially achieve position-dependence, meaning the order of the input bytes matter, whereas this is not relevant in most checksums. This is similar to ROL ADC checksum.
 
+# Fletcher-32 and Adler-32
+![image](https://user-images.githubusercontent.com/1408749/230283398-d158d574-f517-4ac0-895d-ebabe34b9de3.png)
+
+![image](https://user-images.githubusercontent.com/1408749/230282543-8f46c01e-422b-4d39-a057-078853403821.png)
+```
+// Fletcher-32 (Left)
+function f(data, h1 = 0, h2 = 0) {
+  for(let i = 0, ch; i < 2; i++, data >>>= 16)
+    ch = data & 0xFFFF,
+    h2 += h1 += ch;
+
+  h1 %= 0xFFFF, h2 %= 0xFFFF;
+  return ((h2 << 16) |  h1) >>> 0;
+}
+// Adler-32 (Right)
+function f(data, h1 = 1, h2 = 0) {
+  for(let i = 0, ch; i < 4; i++, data >>>= 8)
+    ch = data & 0xFF,
+    h2 += h1 += ch;
+
+  h1 %= 65521, h2 %= 65521;
+  return ((h2 << 16) |  h1) >>> 0;
+}
+
+```
+
+Fletcher-32 simply reads the input in 16-bit chunks. So effectively, it sums 16-bit numbers instead of 8-bit.
+
+Adler-32 on the other hand, is a slight modification (supposedly better). It reads 8 bits at a time, and uses a prime modulus instead of 2^n-1. It also initializes the first checksum to 1, but unless I'm missing something, this has no tangible effect on its effectiveness.
+
 # BSD checksum
 
 ![image](https://user-images.githubusercontent.com/1408749/230278820-1dc9f55d-6417-446a-937f-010e91d8eb35.png)
