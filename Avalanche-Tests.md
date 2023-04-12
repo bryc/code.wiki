@@ -94,11 +94,10 @@ Unfortunately, 6502/6800 `ROL` is "rotate left through carry". I can't quite fig
 # Fletcher-16 checksum
 ![image](https://user-images.githubusercontent.com/1408749/230274973-940c3e10-1c29-4cd9-896e-c2925756a74e.png)
 ```js
-function f(data, h1 = 0, h2 = 0) {
-  for(let i = 0, ch; i < 4; i++, data >>>= 8)
-    ch = data & 0xFF,
-    h2 += h1 += ch;
-
+function fletcher16(data, h1 = 0, h2 = 0) {
+  for(let i = 0; i < data.length; i++) {
+    h2 += h1 += data[i];
+  }
   h1 %= 255, h2 %= 255;
   return (h2 << 8) | h1;
 }
@@ -113,24 +112,21 @@ It's purpose is to essentially achieve position-dependence, meaning the order of
 
 ```
 // Fletcher-32 (Left)
-function f(data, h1 = 0, h2 = 0) {
-  for(let i = 0, ch; i < 2; i++, data >>>= 16)
-    ch = data & 0xFFFF,
-    h2 += h1 += ch;
-
+function fletcher32(data, h1 = 0, h2 = 0) {
+  for(let i = 0; i < data.length; i += 2) {
+    h2 += h1 += data[i+1] << 8 | data[i+0];
+  }
   h1 %= 0xFFFF, h2 %= 0xFFFF;
   return ((h2 << 16) |  h1) >>> 0;
 }
 // Adler-32 (Right)
-function f(data, h1 = 1, h2 = 0) {
-  for(let i = 0, ch; i < 4; i++, data >>>= 8)
-    ch = data & 0xFF,
-    h2 += h1 += ch;
-
+function adler32(data, h1 = 1, h2 = 0) {
+  for(let i = 0; i < data.length; i++) {
+    h2 += h1 += data[i];
+  }
   h1 %= 65521, h2 %= 65521;
   return ((h2 << 16) |  h1) >>> 0;
 }
-
 ```
 
 Fletcher-32 simply reads the input in 16-bit chunks. So effectively, it sums 16-bit numbers instead of 8-bit.
