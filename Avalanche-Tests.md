@@ -5,18 +5,17 @@ First some info about this test. It's called Strict Avalanche Criterion. Exactly
 So, with that of the way, let's start.
 
 
-# XOR checksum
+# XOR checksum (8-bit)
 
-![image](https://user-images.githubusercontent.com/1408749/230244216-f356eb16-ebd5-4134-a077-99714e56ab8d.png)
+![image](https://user-images.githubusercontent.com/1408749/231422486-a2a28639-b48d-47d0-a5b8-38d8c7cf1404.png)
 
 
 ```js
- function f(data, h = 0) {
-  for(let i = 0, ch; i < 4; i++, data >>>= 8)
-    ch = data & 0xFF,
-    h ^= ch;
-
-  return h;
+function xor(data, h1 = 0) {
+  for(let i = 0; i < data.length; i++) {
+    h1 ^= data[i];
+  }
+  return h1;
 }
 ```
 
@@ -24,26 +23,24 @@ Arguably the simplest logical operation for computers to do, and forms an import
 
 According to [this paper](https://users.ece.cmu.edu/~koopman/thesis/maxino_ms.pdf), it is less effective at error detection than addition as an 8-bit checksum (which what it is being tested as in the avalanche diagram).
 
-# ADD checksum / ADC checksum
+# ADD checksum / ADC checksum (8-bit)
 
 ![image](https://user-images.githubusercontent.com/1408749/230246499-027bbb00-dbce-4c23-af92-5b51e8d2a42f.png)
 
 ```js
 // Left: Add
-function f(data, h = 0) {
-  for(let i = 0, ch; i < 4; i++, data >>>= 8)
-    ch = data & 0xFF,
-    h += ch, h &= 0xFF;
-
-  return h;
+function add(data, h1 = 0) {
+  for(let i = 0; i < data.length; i++) {
+    h1 += data[i];
+  }
+  return h1 & 0xFF;
 }
 // Left: Add with Carry
-function f(data, h = 0) {
-  for(let i = 0, ch; i < 4; i++, data >>>= 8)
-    ch = data & 0xFF,
-    h += ch, h &= 0xFF;
-
-  return h;
+function adc(data, h1 = 0) {
+  for(let i = 0; i < data.length; i++) {
+    h1 += data[i];
+  }
+  return h1 % 0xFF;
 }
 ```
 
@@ -57,20 +54,22 @@ It's sometimes called "one's complement addition", though that can be confused w
 
 # ROL ADC checksum
 
-![image](https://user-images.githubusercontent.com/1408749/230248702-247ee2f2-5241-4a55-98d1-842ab4c5655d.png)
+![image](https://user-images.githubusercontent.com/1408749/231487498-7e900b28-5dbd-4c05-a815-b14c40a15b78.png)
+
 
 ```js
-function f(data, h = 0) {
-  for(let i = 0, ch; i < 4; i++, data >>>= 8)
-    ch = data & 0xFF,
-    h = (h << 1) | (h >>> 7),
-    h = (h + ch) % 0xFF;
-
-  return h;
+function roladc(data, h1 = 0) {
+  for(let i = 0; i < data.length; i++) {
+    h1 = (h1 << 1) | (h1 >>> 7);
+    h1 &= 0xFF;
+    h1 += data[i];
+    h1 %= 0xFF;
+  }
+  return h1;
 }
 ```
 
-Perhaps the best checksum possible in the fewest CPU instructions. It is effectively the `ADC`, but uses a `ROL` beforehand, which is a 'rotate left' instruction (and is technically a multiplication by 2 which also adds any carry). The original assembly code for this has been shared around on microcontroller forums, so I must assume it has its merits:
+Perhaps the best checksum possible in the fewest CPU instructions? It is effectively the `ADC`, but uses a `ROL` beforehand, which is a 'rotate left' instruction (and is technically a multiplication by 2 which also adds any carry). The original assembly code for this has been shared around on microcontroller forums, so I must assume it has its merits:
 
 8-bit ASM version (Motorola 6800)
 ```nasm
@@ -90,7 +89,7 @@ L_DBC4   ASL B               ;16-bit sum <<= 1
          CPX     #$0000
          BNE     L_DBC4
 ```
-
+Unfortunately, 6502/6800 `ROL` is "rotate left through carry". I can't quite figure out how to handle the Carry Flag, so what I'm actually implementing is a circular rotate. Perhaps I'll port my 8080 checksum test code to 6502/6800 and see if I can make a proper port.
 
 # Fletcher-16 checksum
 ![image](https://user-images.githubusercontent.com/1408749/230274973-940c3e10-1c29-4cd9-896e-c2925756a74e.png)
