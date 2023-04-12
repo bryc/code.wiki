@@ -2,8 +2,6 @@ Now that I learned how to generate these lil diagrams, I can compare my various 
 
 First some info about this test. It's called Strict Avalanche Criterion. Exactly 1,048,575 random 32-bit numbers are generated in a loop - these are the _samples_ for the test. The more samples, the more precise the measurements are (Though too precise can sometimes hurt the test). These samples serve as the input data to our function. Some of these algorithms are tested as integer hashing functions, also known as "mixing functions", which is often the final step of a hash.  Though most are tested as complete hash functions, because the _input combining step_ often serves as a partial mixing step, and that is important. In this cases, the 32-bit random number is effectively interpreted as 4 subsequent bytes or chars.
 
-Note to self. It's possible to use the 32-bit random number input as a seed to use as a PRNG to generate a byte array. I may want to look into this.
-
 So, with that of the way, let's start.
 
 
