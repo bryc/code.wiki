@@ -47,7 +47,7 @@ function cyb0c(key, h = 1) {
 }
 ```
 
-XORing the input byte here instead of adding has an interesting effect. In some cases I've found that it reduces collisions. Though in this particular case, it's not a significant improvement.
+XORing the input byte here instead of adding has an interesting effect. In some cases I've found that it reduces collisions. In some cases, the reverse is true, however.
 
 # Cyb 0d
 ![image](https://user-images.githubusercontent.com/1408749/232130979-98bdafbc-177d-457e-aa66-5631821b3de6.png)
