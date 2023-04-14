@@ -83,3 +83,21 @@ function cyb1a(key, h = 1) {
 The next obvious step is to add what is called a _finalizer_. This is an operation that occurs after the input is fully integrated into the hash, to do further scrambling of the bits.
 
 In this case, we add a single `addshift` operation, which appears to result in the best distribution out of other combinations. However, a single step is quite weak, and typically cannot scramble the result sufficiently, so we will need to do more.
+
+
+# Cyb 1b
+![image](https://user-images.githubusercontent.com/1408749/232140456-5a3e9a92-4a7a-44c6-8522-8d21e5f31b1b.png)
+
+```js
+function cyb1b(key, h = 1) {
+    for(let i = 0; i < key.length; i++) {
+        h ^= key[i];
+        h += h << 7;
+    }
+    h += h << 17;
+    h ^= h >>> 12;
+    return h >>> 0;
+}
+```
+
+With two mixing steps instead of 1, the results are noticeably improved. These are very likely the most optimal combination of operations as well. To do any better, we have to do more operations.
