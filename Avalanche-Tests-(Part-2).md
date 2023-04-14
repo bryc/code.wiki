@@ -31,3 +31,20 @@ function cyb0b(key, h = 1) {
 ```
 
 With a simple change of the operation order, we achieve a very slight improvement. Generally, we want to incorporate our input as early as possible, so that  dispersive operations have more entropy to work with.
+
+
+# Cyb 0c
+![image](https://user-images.githubusercontent.com/1408749/232128052-a324765d-824a-4f7e-88b4-4298636772d1.png)
+
+
+```js
+function cyb0c(key, h = 1) {
+    for(let i = 0; i < key.length; i++) {
+        h ^= key[i];
+        h += h << 1;
+    }
+    return h >>> 0;
+}
+```
+
+XORing the input byte here instead of adding has an interesting effect. In some cases I've found that it reduces collisions. Though in this particular case, it's not a significant improvement.
