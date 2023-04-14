@@ -48,3 +48,20 @@ function cyb0c(key, h = 1) {
 ```
 
 XORing the input byte here instead of adding has an interesting effect. In some cases I've found that it reduces collisions. Though in this particular case, it's not a significant improvement.
+
+# Cyb 0d
+![image](https://user-images.githubusercontent.com/1408749/232130979-98bdafbc-177d-457e-aa66-5631821b3de6.png)
+
+```js
+function cyb0d(key, h = 1) {
+    for(let i = 0; i < key.length; i++) {
+        h ^= key[i];
+        h += h << 7;
+    }
+    return h >>> 0;
+}
+```
+
+The next obvious improvement is to change the shift amount from 1 to 7. This appears to be the best possible value. It starts to get worse if you go beyond 7 for some reason. What it effectively does, is multiply by 128.
+
+Also, this is where using XOR appears to beat ADD. At least in some particular tests, Add results in more collisions. So we're sticking with XOR for now. 
