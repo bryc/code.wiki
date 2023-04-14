@@ -12,7 +12,7 @@ function cyb0a(key, h = 1) {
 }
 ```
 
-This is our base function, a bare minimum hash. It's a terrible hash, but it introduces us to important concepts:
+This is our base function, a bare minimum hash. It's a terrible hash, but it introduces us two important concepts:
 
 * We initialize the hash to a non-zero value, so any zeroes in the input still change the output.
 * We _add_ a left shifted version of the hash back into the hash. This establishes position-dependence and serves as a minimal mixing operation. Adding or XORing a transformed version of the hash, back into the hash, is a common approach for achieving mixing, and is often extended to multiplication as well.
