@@ -65,3 +65,21 @@ function cyb0d(key, h = 1) {
 The next obvious improvement is to change the shift amount from 1 to 7. This appears to be the best possible value. It starts to get worse if you go beyond 7 for some reason. What it effectively does, is multiply by 128.
 
 Also, this is where using XOR appears to beat ADD. At least in some particular tests, Add results in more collisions. So we're sticking with XOR for now. 
+
+# Cyb 1a
+![image](https://user-images.githubusercontent.com/1408749/232138057-4751f6bd-f84f-4262-b95f-a9b8fba760eb.png)
+
+```js
+function cyb1a(key, h = 1) {
+    for(let i = 0; i < key.length; i++) {
+        h ^= key[i];
+        h += h << 7;
+    }
+    h += h >>> 14;
+    return h >>> 0;
+}
+```
+
+The next obvious step is to add what is called a _finalizer_. This is an operation that occurs after the input is fully integrated into the hash, to do further scrambling of the bits.
+
+In this case, we add a single `addshift` operation, which appears to result in the best distribution out of other combinations. However, a single step is quite weak, and typically cannot scramble the result sufficiently, so we will need to do more.
