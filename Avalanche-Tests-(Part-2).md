@@ -166,3 +166,24 @@ Here's Jenkins' well known hash (init `h = 1`), its quite similar to the other h
 Oddly, my final mixer doesn't work as well in this case, nor can I seem to find any better constants for this construction. It also appears to do better with ` h += key[i]` instead of ` h ^= key[i]`. Very curious.
 
 However, it still requires up to 6-7 final mixing steps to achieve avalanche (it fully avalanches with the 7 final steps of `cyb1d`). So it's probably not worth the extra op per byte IMO.
+
+# Cyb 2a
+![image](https://user-images.githubusercontent.com/1408749/232168259-322058c1-6c12-4a0e-9023-e9e9684c2601.png)
+
+
+```js
+function cyb2a(key, h = 1) {
+    for(let i = 0; i < key.length; i++) {
+        h ^= key[i];
+        h += h << 7;
+    }
+    h += h >>> 15;
+    h ^= Math.imul(h, h);
+    h += h >>> 15;
+    return h >>> 0;
+}
+```
+
+Up until now we've been limited to left and right shifts,intentionally avoiding multiplication. In the past, multiplication was slow, and shifting was fast, so it made sense to use the fast option. But multiplication allows for far better mixing, as we can see here.
+
+In fact, here we're using 'xorsquare', which has some interesting properties. However, constant multipliers can also be used in fewer steps than shifts.
