@@ -183,7 +183,3 @@ CRC is a 'proper' error detection code. Basically, it should detect more errors 
 CRC has often been used in hash functions, however, it has terrible avalanche behavior and is often much slower. It should only be used as a checksum for short input lengths.
 
 For reference, I also tested (and verified) [CRC-32](https://user-images.githubusercontent.com/1408749/230292280-edf3efbc-a109-436d-b0cd-da211666178c.png).
-
-****
-
-Okay then, with all of these 8-bit and 16-bit checksums out of the way, we'll focus on various iterations of simple hash functions using what I've learned.
