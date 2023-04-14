@@ -187,3 +187,21 @@ function cyb2a(key, h = 1) {
 Up until now we've been limited to left and right shifts,intentionally avoiding multiplication. In the past, multiplication was slow, and shifting was fast, so it made sense to use the fast option. But multiplication allows for far better mixing, as we can see here.
 
 In fact, here we're using 'xorsquare', which has some interesting properties. However, constant multipliers can also be used in fewer steps than shifts.
+
+# Cyb 2b
+![image](https://user-images.githubusercontent.com/1408749/232170220-65745def-2581-4517-83cb-203e2ca112ab.png)
+
+```js
+function cyb2b(key, h = 1) {
+    for(let i = 0; i < key.length; i++) {
+        h ^= key[i];
+        h = Math.imul(h, 1828025797);
+    }
+    h ^= h >>> 15;
+    h ^= Math.imul(h, h);
+    h ^= h >>> 15;
+    return h >>> 0;
+}
+```
+
+Using `Math.imul` in the loop, with a large 32-bit multiplier, can skyrocket us into avalanche territory. Not bad at all.
