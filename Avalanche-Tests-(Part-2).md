@@ -107,7 +107,7 @@ With two mixing steps instead of 1, the results are noticeably improved. These a
 ![image](https://user-images.githubusercontent.com/1408749/232146103-da82e04c-a7f7-48cf-932c-df71fe5f69ef.png)
 
 ```js
-function cyb1b(key, h = 1) {
+function cyb1c(key, h = 1) {
     for(let i = 0; i < key.length; i++) {
         h ^= key[i];
         h += h << 7;
@@ -119,5 +119,27 @@ function cyb1b(key, h = 1) {
 }
 ```
 
-As you can see, as we add more operations, the mixing improves. Interestingly, both Marsaglia's Xorshift pseudorandom number generator and Jenkin's hash use a 3-step mixer. I'm not entirely sure what the best combination is, but `17 12 4` is possibly better than Marsaglia and Jenkins' constants.
+As you can see, as we add more operations, the mixing improves. Interestingly, both Marsaglia's _Xorshift_ pseudorandom number generator and Jenkin's One-at-a-time hash use a 3-step mixer. I'm not entirely sure what the best combination is, but `17 12 4` appears better than Marsaglia and Jenkins' constants.
 
+# Cyb 1d
+![image](https://user-images.githubusercontent.com/1408749/232155129-10c3245f-6729-45c2-9178-f8882f900925.png)
+
+
+```js
+function cyb1d(key, h = 1) {
+    for(let i = 0; i < key.length; i++) {
+        h ^= key[i];
+        h += h << 7;
+    }
+    h ^= h << 17;
+    h += h >>> 12;
+    h ^= h << 4;
+    h += h >>> 7;
+    h ^= h << 5;
+    h += h >>> 13;
+    h ^= h << 15;
+    return h >>> 0;
+}
+```
+
+Taking this approach to the extreme, we start to see what a more complete avalanche looks like - most pixels should be black. Bbut there's still detectable bias. Notice some patterns still exist in the grey pixels, as well as a few lone blue pixels.
