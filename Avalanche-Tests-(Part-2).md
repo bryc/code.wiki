@@ -142,4 +142,27 @@ function cyb1d(key, h = 1) {
 }
 ```
 
-Taking this approach to the extreme, we start to see what a more complete avalanche looks like - most pixels should be black. Bbut there's still detectable bias. Notice some patterns still exist in the grey pixels, as well as a few lone blue pixels.
+Taking this approach to the extreme, we start to see what a more complete avalanche looks like - most pixels should be black. But there's still detectable bias. Notice some patterns still exist in the grey pixels, as well as a few lone blue pixels.
+
+# Jenkins One-At-A-Time
+![image](https://user-images.githubusercontent.com/1408749/232160622-98344ac0-63e3-4f0c-9c73-f6e54f436f48.png)
+
+```js
+function jenkins(key, h = 1) {
+    for(let i = 0; i < key.length; i++) {
+        h += key[i];
+        h += h << 10;
+        h ^= h >>> 6;
+    }
+    h += h << 3;
+    h ^= h >>> 11;
+    h += h << 15;
+    return h >>> 0;
+}
+```
+
+Here's Jenkins' well known hash (init `h = 1`), its quite similar to the other hashes so far, except it does two steps for every byte instead of one. This allows it to mix slightly better with its 3-step final mixer.
+
+Oddly, my final mixer doesn't work as well in this case, nor can I seem to find any better constants for this construction. It also appears to do better with ` h += key[i]` instead of ` h ^= key[i]`. Very curious.
+
+However, it still requires up to 6-7 final mixing steps to achieve avalanche (it fully avalanches with the 7 final steps of `cyb1d`). So it's probably not worth the extra op per byte IMO.
