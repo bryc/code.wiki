@@ -1,4 +1,4 @@
-For this part, I'll be focusing on various iterations of simple hash functions I've been experimenting with, to show how a hash function design might evolve.
+For this part, I'll be focusing on various iterations of simple hash functions that I've been experimenting with. This shows how a hash function design might evolve.
 
 # Cyb 0a
 ![image](https://user-images.githubusercontent.com/1408749/232122195-24111f7a-fb32-4a73-8add-ded12b8c38a9.png)
