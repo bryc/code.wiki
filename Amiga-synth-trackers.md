@@ -15,6 +15,7 @@
 * [AProSys](#AProSys)
 * [Fred Editor](#Fred-Editor)
 * [JamCracker](#JamCracker)
+* [Pumatracker](#Pumatracker)
 * [EarAche](#EarAche)
 * [Face The Music](#Face-The-Music)
 * [GlueMon](#GlueMon)
@@ -144,6 +145,13 @@ https://www.exotica.org.uk/wiki/AProSys
 https://www.exotica.org.uk/wiki/JamCracker
 
 ![image](https://user-images.githubusercontent.com/1408749/54122653-07881f80-43d4-11e9-9d7c-7cb2dc4da4e3.png)
+
+## Pumatracker
+1991 Agile. Sample+synth.
+
+https://www.exotica.org.uk/wiki/PumaTracker
+
+![image](https://github.com/bryc/code/assets/1408749/04947741-6c99-4344-9f47-04b640c7fdf7)
 
 ## EarAche
 1990 Morten Groulef. Obscure as hell. Sample+synth
