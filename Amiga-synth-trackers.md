@@ -27,7 +27,7 @@
 * [StoneTracker](#StoneTracker)
 * [Music Assembler](#Music-Assembler)
 * [David Whittaker](#David-Whittaker)
-* Aegis Sonix
+* [Aegis Sonix](#Aegis-Sonix)
 
 
 ## AHX
@@ -36,7 +36,7 @@
 ![image](https://user-images.githubusercontent.com/1408749/54091231-14652e80-4354-11e9-89e6-7596578191f8.png)
 
 ## PreTr4cker
-2019 Abyss. A "Crosstracker" (compose on Windows, plays back on Amiga), by the same group that did AHX. It is synthetic (samples generated at runtime), although file size is not as small as AHX. Seems very capable.
+2019 Abyss. A "Crosstracker" (compose on Windows, plays back on Amiga), by the same group that did AHX. It is synthetic, but not real time (samples generated at runtime). Although file size is not as small as AHX. Seems very capable of more sophisticated sounds, even somewhat realistic percussive sounds. The downside is that some noticeable loading is required before playback while the samples are generated.
 
 ![image](https://user-images.githubusercontent.com/1408749/57010702-1c12b800-6bcc-11e9-82f4-fb6232e4aebd.png)
 
@@ -80,7 +80,6 @@ https://www.exotica.org.uk/wiki/Mugician
 ![image](https://user-images.githubusercontent.com/1408749/149044301-6dfb3075-6776-4ec3-9de8-75845e360192.png)
 ![enlarge](https://user-images.githubusercontent.com/1408749/54090960-758b0300-4350-11e9-97a8-d7c7ed8ac7fc.jpg)
 
-
 ## Future Composer
 1990 Supersero/Superions. Sample+synth. Seems to also use pattern matrix. Based on Hippel's routines.
 
@@ -100,7 +99,6 @@ https://www.exotica.org.uk/wiki/DeltaMusic
 
 ![image](https://user-images.githubusercontent.com/1408749/54091273-dc122000-4354-11e9-8a9e-e1bd1acb6412.png)
 
-
 ## Sidmon
 
 1989 by Reinier van Vliet (Rhino/Team Hoi). Sample+synth. 
@@ -109,12 +107,10 @@ https://www.exotica.org.uk/wiki/Sidmon
 
 ![image](https://user-images.githubusercontent.com/1408749/54091462-a0785580-4356-11e9-80e7-fb02242905ac.png)
 
-
 ## Sidmon II
 1990 Unknown/DOC. 
 
 ![image](https://user-images.githubusercontent.com/1408749/54129789-6b671400-43e5-11e9-9e6e-089de14da3e4.png)
-
 
 ## Sonic Arranger
 1990 BrainTrace Design. Shareware. 4 channels, sample+synth. Seems decent actually, but not supported in FlodJS, and barely any code online.
@@ -125,10 +121,8 @@ File parser: https://github.com/IllidanS4/AmiMus/blob/master/SonicArranger.cs
 
 ![image](https://user-images.githubusercontent.com/1408749/54112206-02b77180-43bc-11e9-9586-0a5e4dc1b613.png)
 
-
 ## Synth Pack
 1989-1992 Karsten Obarski. 4 channels, subsongs. sample+synth. 
-
 
 ## AProSys
 
@@ -137,7 +131,6 @@ File parser: https://github.com/IllidanS4/AmiMus/blob/master/SonicArranger.cs
 https://www.exotica.org.uk/wiki/AProSys
 
 ![image](https://user-images.githubusercontent.com/1408749/54119492-d99edd00-43cb-11e9-9097-b643fd460d28.png)
-
 
 ## Fred Editor
 
@@ -180,7 +173,6 @@ http://ftp.amigascne.org/pub/amiga/Sound/Medley_Sound_Editor.lha
 
 https://www.exotica.org.uk/wiki/Future_Player
 
-
 ## Jeron Tel
 https://www.exotica.org.uk/wiki/Jeroen_Tel_(format)
 
@@ -211,7 +203,6 @@ No synthetic instruments, but has interesting ideas and lots of docs.
 ## David Whittaker
 David Whittaker's format used in games.
 
-
 ## InStereo!
 Origin format of Synthesis, which later became Sonic Arranger. InStereo! is obsolete. Screenshot is of InStereo_2.10d.
 ![image](https://user-images.githubusercontent.com/1408749/74071518-27540900-49d2-11ea-89fa-bd9d3f38987f.png)
@@ -221,3 +212,7 @@ ftp://ftp.untergrund.net/users/buzz/exotica/development/format_descriptions/is/
 http://ftp.amigascne.org/pub/amiga/Sound/InStereo210d_Booth.lha	
 
 ftp://ftp.spaceballs.no/staff/Dumps/Ziphoid_Collection/afl_compact_173.adf
+
+## Aegis Sonix
+
+Not a tracker per-se, but a notable early software synthesizer that could also play songs. Have to look into it properly at some point.
