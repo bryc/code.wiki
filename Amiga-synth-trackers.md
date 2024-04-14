@@ -73,7 +73,7 @@ Formats:
 ![image](https://user-images.githubusercontent.com/1408749/54089555-6d2acc00-4340-11e9-8986-181cc184d2f1.png)
 
 ## Digital Mugician 
-1990 Thalamus Software (Reinier van Vliet). Not sure if synthetic (seems mostly samples), but it's also pattern-matrix. Might be able to "draw" waveforms?
+1990 Thalamus Software (Reinier van Vliet). Sample+synth - based on SidMon. It uses pattern-matrix. Might be able to "draw" waveforms?
 
 file extensions are .dmu and .mug.
 
