@@ -147,7 +147,7 @@ https://www.exotica.org.uk/wiki/JamCracker
 ![image](https://user-images.githubusercontent.com/1408749/54122653-07881f80-43d4-11e9-9d7c-7cb2dc4da4e3.png)
 
 ## Pumatracker
-1991 Agile. Sample+synth.
+1991 Agile. Sample+synth. Uses a pattern matrix.
 
 https://www.exotica.org.uk/wiki/PumaTracker
 
@@ -212,7 +212,7 @@ No synthetic instruments, but has interesting ideas and lots of docs.
 David Whittaker's format used in games.
 
 ## InStereo!
-Origin format of Synthesis, which later became Sonic Arranger. InStereo! is obsolete. Screenshot is of InStereo_2.10d.
+Origin format of Synthesis, which later became Sonic Arranger. InStereo! is less capable than its successors. Screenshot is of InStereo_2.10d.
 ![image](https://user-images.githubusercontent.com/1408749/74071518-27540900-49d2-11ea-89fa-bd9d3f38987f.png)
 
 ftp://ftp.untergrund.net/users/buzz/exotica/development/format_descriptions/is/	
