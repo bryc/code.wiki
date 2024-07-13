@@ -106,7 +106,7 @@ Based on Don Park's code. Originally posted on [SourceForge](https://identicons.
 
 This is "qidenticon.py" or "identicon.py":
 
-![image](https://raw.githubusercontent.com/jakobvarmose/go-qidenticon/master/sample.png)
+![image](https://github.com/user-attachments/assets/86ed64dc-fbb2-4dfc-a6c7-7aa7c2a8509a)
 
 This is very similar to the previous, posted to [GitHub](https://github.com/shnjp/identicon/blob/master/identicon.py) in 2010 (2009?). qidenticon was based on it and made in 2013.
 
